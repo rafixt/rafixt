@@ -19,7 +19,7 @@ Building fast, affordable hosting and fun open-source tools for everyone.
 | Website | What it is |
 |---|---|
 | [hostneed.com](https://hostneed.com) | **HOST NEED** — web hosting services: shared hosting, reseller hosting, domains and more |
-| [sub.zxtbd.top](https://sub.zxtbd.top) | Online service by ZXT |
+| [sub.zxtbd.top](https://sub.zxtbd.top) | **Subdomain selling website** — get free or paid subdomains |
 | [sms.zxtbd.top](https://sms.zxtbd.top) | **ZXT SMS** — bulk SMS service |
 
 ## 🚀 What I Do
