@@ -41,7 +41,7 @@ Fun Python animations that run live inside Termux on Android — no heavy packag
 | [termux-hearts](https://github.com/rafixt/termux-hearts) | Glowing neon heart animations, pure Python |
 | [termux-flowers](https://github.com/rafixt/termux-flowers) | Blooming rose animations, pure Python |
 | [termux-animations](https://github.com/rafixt/termux-animations) | Butterfly, globe and birthday animations |
-| [flowers-bouquet](https://github.com/rafixt/flowers-bouquet) | 16 animated flower bouquets in Python (pygame) |
+| [flowers-bouquet](https://github.com/rafixt/flowers-bouquet) | 16 animated flower bouquets in Python for Termux |
 
 ## 🧰 Tech I Work With
 
