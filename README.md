@@ -42,6 +42,7 @@ Fun Python animations that run live inside Termux on Android — no heavy packag
 | [termux-flowers](https://github.com/rafixt/termux-flowers) | Blooming rose animations, pure Python |
 | [termux-animations](https://github.com/rafixt/termux-animations) | Butterfly, globe and birthday animations |
 | [flowers-bouquet](https://github.com/rafixt/flowers-bouquet) | 16 animated flower bouquets in Python for Termux |
+| [html-animations](https://github.com/rafixt/html-animations) | Particle flower animations in HTML/CSS/JS, live in browser |
 
 ## 🧰 Tech I Work With
 
