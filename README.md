@@ -57,7 +57,7 @@ Pure Python animations that run live inside Termux on Android. No heavy packages
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,python,mysql,linux,git,html,css&theme=dark" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=php,laravel,python,mysql,linux,git,html,css,js&theme=dark" alt="Tech stack icons" />
 
 </div>
 
