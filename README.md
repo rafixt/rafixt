@@ -36,11 +36,11 @@ Fun Python animations that run live inside Termux on Android — no heavy packag
 
 | Project | Description |
 |---|---|
-| [termux-video-ascii](https://github.com/rafixt/termux-video-ascii) | Play videos in Termux as dots and ASCII symbols |
-| [termux-photo-ascii](https://github.com/rafixt/termux-photo-ascii) | Turn a photo into living coloured ASCII characters |
-| [termux-hearts](https://github.com/rafixt/termux-hearts) | Glowing neon heart animations, pure Python |
-| [termux-flowers](https://github.com/rafixt/termux-flowers) | Blooming rose animations, pure Python |
-| [termux-animations](https://github.com/rafixt/termux-animations) | Butterfly, globe and birthday animations |
+| [video-ascii](https://github.com/rafixt/video-ascii) | Play videos in Termux as dots and ASCII symbols |
+| [photo-ascii](https://github.com/rafixt/photo-ascii) | Turn a photo into living coloured ASCII characters |
+| [hearts](https://github.com/rafixt/hearts) | Glowing neon heart animations, pure Python |
+| [flowers](https://github.com/rafixt/flowers) | Blooming rose animations, pure Python |
+| [animations](https://github.com/rafixt/animations) | Butterfly, globe and birthday animations |
 | [flowers-bouquet](https://github.com/rafixt/flowers-bouquet) | 16 animated flower bouquets in Python for Termux |
 | [iron-man-hud](https://github.com/rafixt/iron-man-hud) | Jarvis-style HUD animation in HTML/CSS/JS, live in browser |
 
