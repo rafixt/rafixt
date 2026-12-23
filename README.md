@@ -1,6 +1,6 @@
 <div align="center">
 
-# RAFIxT
+<img src="logo.png" alt="RAFIxT" width="320" />
 
 **Founder of HOST NEED** · Web hosting, domains and bulk SMS
 
