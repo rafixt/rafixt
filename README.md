@@ -43,7 +43,6 @@ Fun Python animations that run live inside Termux on Android — no heavy packag
 | [termux-animations](https://github.com/rafixt/termux-animations) | Butterfly, globe and birthday animations |
 | [flowers-bouquet](https://github.com/rafixt/flowers-bouquet) | 16 animated flower bouquets in Python for Termux |
 | [iron-man-hud](https://github.com/rafixt/iron-man-hud) | Jarvis-style HUD animation in HTML/CSS/JS, live in browser |
-| [termux-games](https://github.com/rafixt/termux-games) | Snake and 2048 games for Termux, pure Python |
 
 ## 🧰 Tech I Work With
 
