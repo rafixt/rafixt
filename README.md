@@ -13,6 +13,12 @@ Fast, affordable hosting and open-source Termux tools.
 
 </div>
 
+<div align="center">
+
+**04** Websites built &nbsp;·&nbsp; **10** Projects built &nbsp;·&nbsp; **1** Happy client &nbsp;·&nbsp; **9-11** Support hours
+
+</div>
+
 ## Running websites
 
 | Website | What it is |
@@ -45,14 +51,11 @@ Pure Python animations that run live inside Termux on Android. No heavy packages
 
 ## Tech
 
-![PHP](https://img.shields.io/badge/PHP-1C1B1A?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-1C1B1A?style=flat-square&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-1C1B1A?style=flat-square&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-1C1B1A?style=flat-square&logo=mysql&logoColor=white)
-![cPanel](https://img.shields.io/badge/cPanel-1C1B1A?style=flat-square&logo=cpanel&logoColor=white)
-![WHMCS](https://img.shields.io/badge/WHMCS-1C1B1A?style=flat-square&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-1C1B1A?style=flat-square&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-1C1B1A?style=flat-square&logo=git&logoColor=white)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=php,laravel,python,mysql,linux,git,html,css,js&theme=dark" alt="Tech stack icons" />
+
+</div>
 
 ## Contact
 
