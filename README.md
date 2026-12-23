@@ -1,72 +1,70 @@
 <div align="center">
 
-# 👋 Hi, I'm RAFIxT
+# RAFIxT
 
-### Founder of HOST NEED · Web Hosting & Online Services
+**Founder of HOST NEED** · Web hosting, domains and bulk SMS
 
-Building fast, affordable hosting and fun open-source tools for everyone.
+Fast, affordable hosting and open-source Termux tools.
 
-[![Instagram](https://img.shields.io/badge/Instagram-@hostneed-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/hostneed)
-[![Email](https://img.shields.io/badge/Email-support%40hostneed.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:support@hostneed.com)
-[![Website](https://img.shields.io/badge/Website-hostneed.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hostneed.com)
+[![Website](https://img.shields.io/badge/hostneed.com-790B13?style=flat-square)](https://hostneed.com)
+[![Instagram](https://img.shields.io/badge/@hostneed-790B13?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/hostneed)
+[![Email](https://img.shields.io/badge/support@hostneed.com-790B13?style=flat-square&logo=gmail&logoColor=white)](mailto:support@hostneed.com)
+[![Portfolio](https://img.shields.io/badge/rafixt.com-790B13?style=flat-square)](https://rafixt.com)
 
 </div>
 
----
-
-## 🌐 Running Websites
+## Running websites
 
 | Website | What it is |
 |---|---|
-| [hostneed.com](https://hostneed.com) | **HOST NEED** — web hosting services: shared hosting, reseller hosting, domains and more |
-| [sub.zxtbd.top](https://sub.zxtbd.top) | **Subdomain selling website** — get free or paid subdomains |
-| [sms.zxtbd.top](https://sms.zxtbd.top) | **ZXT SMS** — bulk SMS service |
+| [hostneed.com](https://hostneed.com) | HOST NEED — shared and reseller hosting, domains |
+| [sub.zxtbd.top](https://sub.zxtbd.top) | Subdomain selling website — free or paid subdomains |
+| [sms.zxtbd.top](https://sms.zxtbd.top) | ZXT SMS — bulk SMS service |
 
-## 🚀 What I Do
+## What I do
 
-- 🖥️ **Web Hosting** — shared, reseller and BDIX hosting through HOST NEED
-- 🌍 **Domains** — registration and management
-- 📩 **Bulk SMS** — fast and reliable SMS service
-- 🐍 **Python Tools** — terminal animations and ASCII art that run on your phone
-- 🛠️ **Web Development** — building and maintaining online platforms
+- **Web hosting** — shared, reseller and BDIX hosting through HOST NEED
+- **Domains** — registration and management
+- **Bulk SMS** — fast and reliable SMS service
+- **Python tools** — terminal animations and ASCII art for Termux
+- **Web development** — Laravel and PHP platforms
 
-## 📱 Termux Projects
+## Termux projects
 
-Fun Python animations that run live inside Termux on Android — no heavy packages needed.
+Pure Python animations that run live inside Termux on Android. No heavy packages needed.
 
 | Project | Description |
 |---|---|
 | [video-ascii](https://github.com/rafixt/video-ascii) | Play videos in Termux as dots and ASCII symbols |
-| [photo-ascii](https://github.com/rafixt/photo-ascii) | Turn a photo into living coloured ASCII characters |
-| [hearts](https://github.com/rafixt/hearts) | Glowing neon heart animations, pure Python |
-| [flowers](https://github.com/rafixt/flowers) | Blooming rose animations, pure Python |
-| [animations](https://github.com/rafixt/animations) | Butterfly, globe and birthday animations |
-| [flowers-bouquet](https://github.com/rafixt/flowers-bouquet) | 16 animated flower bouquets in Python for Termux |
-| [iron-man-hud](https://github.com/rafixt/iron-man-hud) | Jarvis-style HUD animation in HTML/CSS/JS, live in browser |
+| [photo-ascii](https://github.com/rafixt/photo-ascii) | Turn a photo into living coloured ASCII |
+| [hearts](https://github.com/rafixt/hearts) | Glowing heart animations, pure Python |
+| [flowers](https://github.com/rafixt/flowers) | Blooming flower animations, pure Python |
+| [animations](https://github.com/rafixt/animations) | Butterfly, globe, birthday cake and more |
+| [flowers-bouquet](https://github.com/rafixt/flowers-bouquet) | 16 animated flower bouquets for Termux |
+| [iron-man-hud](https://github.com/rafixt/iron-man-hud) | Jarvis-style HUD in HTML/CSS/JS — [live demo](https://rafixt.github.io/demos/iron-man-hud.html) |
 
-## 🧰 Tech I Work With
+## Tech
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square&logo=cpanel&logoColor=white)
-![WHMCS](https://img.shields.io/badge/WHMCS-0A66C2?style=flat-square&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-1C1B1A?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-1C1B1A?style=flat-square&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1C1B1A?style=flat-square&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-1C1B1A?style=flat-square&logo=mysql&logoColor=white)
+![cPanel](https://img.shields.io/badge/cPanel-1C1B1A?style=flat-square&logo=cpanel&logoColor=white)
+![WHMCS](https://img.shields.io/badge/WHMCS-1C1B1A?style=flat-square&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-1C1B1A?style=flat-square&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-1C1B1A?style=flat-square&logo=git&logoColor=white)
 
-## 📬 Contact
+## Contact
 
-- 📸 Instagram: [@hostneed](https://instagram.com/hostneed)
-- ✉️ Email: [support@hostneed.com](mailto:support@hostneed.com)
-- 🌐 Website: [hostneed.com](https://hostneed.com)
+- Instagram — [@hostneed](https://instagram.com/hostneed)
+- Email — [support@hostneed.com](mailto:support@hostneed.com)
+- Website — [hostneed.com](https://hostneed.com)
+- Portfolio — [rafixt.com](https://rafixt.com)
 
-For hosting, domains or SMS service — feel free to reach out any time.
-
----
+For hosting, domains or SMS service, feel free to reach out any time.
 
 <div align="center">
 
-⭐ Star a repo if you like it · Thanks for visiting!
+Star a repo if you like it. Thanks for visiting.
 
 </div>
